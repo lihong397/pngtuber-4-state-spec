@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PNGTuber 4-State Spec &amp; Free Browser Voice Player (Veadotube Mini / OBS) — VtuSnap</title>
+  <meta name="description" content="Open 4-state Veadotube Mini & PNGTuber Plus transparent PNG specification (900x1200 RGBA), OBS #00FF00 chroma key guide, free 4-frame sample pack, and browser voice-activated PNGTuber maker." />
+  <style>
+    :root { --paper:#F4F2EA; --ink:#132238; --accent:#E5422B; --muted:#465872; }
+    *{box-sizing:border-box} body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6}
+    .wrap{max-width:980px;margin:0 auto;padding:36px 20px 64px}
+    .badge{display:inline-block;padding:4px 10px;border:2px solid var(--ink);border-radius:6px;background:#FFF4E0;font:700 11px/1.2 ui-monospace,monospace;text-transform:uppercase}
+    h1{font-size:clamp(28px,4vw,42px);line-height:1.1;margin:14px 0 10px}
+    h2{margin:34px 0 12px;font-size:22px}
+    .lead{font-size:16px;color:var(--muted);max-width:760px}
+    .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 28px}
+    .btn{display:inline-block;padding:12px 20px;border:2px solid var(--ink);border-radius:10px;font:700 13px/1 ui-monospace,monospace;text-decoration:none;text-transform:uppercase}
+    .btn-primary{background:var(--accent);color:#fff;box-shadow:4px 4px 0 var(--ink)}
+    .btn-sec{background:#fff;color:var(--ink)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin:18px 0}
+    .card{background:#FFFDF8;border:2px solid var(--ink);border-radius:14px;padding:12px;text-align:center}
+    .card img{width:100%;aspect-ratio:3/4;object-fit:contain;border-radius:8px;background:repeating-conic-gradient(#eceae2 0% 25%,#fff 0% 50%) 50%/16px 16px}
+    .card p{margin:8px 0 0;font:700 12px/1.3 ui-monospace,monospace}
+    table{width:100%;border-collapse:collapse;background:#FFFDF8;border:2px solid var(--ink);border-radius:12px;overflow:hidden;font-size:14px}
+    th,td{padding:10px 12px;border-bottom:1px solid #D4CEBE;text-align:left}
+    th{background:var(--ink);color:#F4F2EA;font:700 12px/1 ui-monospace,monospace;text-transform:uppercase}
+    code{background:#ECE8DC;padding:2px 6px;border-radius:4px;font-size:13px}
+    footer{margin-top:44px;padding-top:18px;border-top:2px solid #D4CEBE;font-size:13px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <span class="badge">Free 4-Frame Voice Stage · 900×1200 RGBA PNG Spec · OBS #00FF00</span>
+    <h1>PNGTuber 4-State Spec &amp; Free Browser Voice Player</h1>
+    <p class="lead">Open 4-state transparent PNG specification for <strong>Veadotube Mini</strong>, <strong>PNGTuber Plus</strong>, and <strong>OBS Studio</strong>, backed by VtuSnap's free browser-based voice-activated PNGTuber player ($0, no sign-in, offline <code>.HTML</code> export) and 20–30 credit AI 4-state generator.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://2dvtubermaker.com/pngtuber-maker">Launch Free PNGTuber Maker Online →</a>
+      <a class="btn btn-sec" href="https://2dvtubermaker.com/">Upgrade to 12-Layer 2D VTuber + .PSD</a>
+      <a class="btn btn-sec" href="https://2dvtubermaker.com/nano-banana-3-live2d">Nano Banana 3 Live2D Online</a>
+    </div>
+
+    <h2>4-State Transparent PNG Sample Pack (Cyber Neko · 900 × 1200 px)</h2>
+    <div class="grid">
+      <div class="card"><img src="samples/01_idle_closed_mouth.png" alt="01 Idle Closed Mouth" /><p>01_idle_closed_mouth.png</p></div>
+      <div class="card"><img src="samples/02_talking_open_mouth.png" alt="02 Talking Open Mouth" /><p>02_talking_open_mouth.png</p></div>
+      <div class="card"><img src="samples/03_blinking_closed_mouth.png" alt="03 Blinking Closed Mouth" /><p>03_blinking_closed_mouth.png</p></div>
+      <div class="card"><img src="samples/04_blinking_open_mouth.png" alt="04 Blinking Open Mouth" /><p>04_blinking_open_mouth.png</p></div>
+    </div>
+
+    <h2>Veadotube Mini &amp; PNGTuber Plus 4-State Mapping</h2>
+    <table>
+      <thead><tr><th>File Name</th><th>Eyes</th><th>Mouth</th><th>Veadotube Mini Slot</th><th>VtuSnap AI Cost</th></tr></thead>
+      <tbody>
+        <tr><td><code>01_idle_closed_mouth.png</code></td><td>Open</td><td>Closed</td><td>Closed mouth (Idle)</td><td>0 cr clean front / 10 cr preset or busy bg</td></tr>
+        <tr><td><code>02_talking_open_mouth.png</code></td><td>Open</td><td>Open</td><td>Open mouth (Talking)</td><td>10 credits (silhouette-locked AI edit)</td></tr>
+        <tr><td><code>03_blinking_closed_mouth.png</code></td><td>Closed</td><td>Closed</td><td>Closed mouth (Blinking)</td><td>10 credits (silhouette-locked AI edit)</td></tr>
+        <tr><td><code>04_blinking_open_mouth.png</code></td><td>Closed</td><td>Open</td><td>Open mouth (Talking + Blinking)</td><td>0 credits (automated local Canvas blend)</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Browser Alternative to Veadotube Mini, Fugitech &amp; Desktop Software</h2>
+    <ul>
+      <li><strong>100% Free Browser Player ($0, No Sign-In, Chromebook Ready):</strong> Drop 2–4 local transparent PNGs into <a href="https://2dvtubermaker.com/pngtuber-maker">2dvtubermaker.com/pngtuber-maker</a>; microphone audio and local PNGs never leave your device.</li>
+      <li><strong>Standalone Offline <code>.HTML</code> Export:</strong> Export one self-contained HTML file (~0.3–1.2 MB) that runs in OBS Studio without keeping any website open.</li>
+      <li><strong>OBS <code>#00FF00</code> Green Screen (Zero macOS Black Screen):</strong> Press <code>F</code> for viewport-locked fullscreen, then apply OBS Chroma Key (Green, Similarity ~400, Smoothness ~80, Spill Reduction ~95).</li>
+      <li><strong>No-Artwork 9×6×3 Character Creator:</strong> Generate a custom 4-state PNGTuber pack from 9 original archetypes × 6 art styles × 3 gender presentations (162 base combinations) for 30 credits (~$0.67).</li>
+    </ul>
+
+    <footer>
+      Maintained by <a href="https://2dvtubermaker.com/pngtuber-maker">VtuSnap (2dvtubermaker.com)</a> · Independent open specification; not affiliated with Veadotube, PNGTuber Plus, or Live2D Inc.
+    </footer>
+  </main>
+</body>
+</html>
